@@ -76,14 +76,14 @@ const config = {
         disableSwitch: true,
         defaultMode: 'light'
       },
-
+/*
       announcementBar: {
         id: 'mvc-maintenance-only',
         content: "<h1 style='font-size: 120%'><strong>Support for PHP 8.5 added to LMC Packages. <a href='/blog/PHP-8-5'>Details</a> </strong></h1>",
         isCloseable: false,
         backgroundColor: 'lightyellow'
       },
-
+*/
       navbar: {
         title: 'LM-Commons',
         logo: {
@@ -129,7 +129,7 @@ const config = {
             items: [
               {
                 label: 'Discord',
-                href: 'https://discord.gg/nAAu7AhR',
+                href: 'https://discord.gg/kUQsnPSGA',
               },
             ],
           },
