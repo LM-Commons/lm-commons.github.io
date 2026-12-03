@@ -1,4 +1,4 @@
-name: Test Build GitHub Pages
+name: Continuous Integration Testing
 
 defaults:
   run:
