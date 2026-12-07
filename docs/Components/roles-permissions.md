@@ -49,8 +49,8 @@ LmcRbacMvc provides:
 - Controller and view authorization plugins
 
 :::warning
-LmcRbacMvc is now in Maintenance-only.
-See this [blog post](/blog/MVC-maintenance-only)
+LmcRbacMvc is now Security-only.
+See this [blog post](/blog/MVC-security-only)
 :::
 
 ![Version](https://poser.pugx.org/lm-commons/lmc-rbac-mvc/version)

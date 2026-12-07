@@ -9,8 +9,8 @@ LmcCors is a simple Laminas MVC module that provides support to handle
 Cross-Origin Resource Sharing (CORS).
 
 :::warning
-LmcCors is now in Maintenance-only.
-See this [blog post](/blog/MVC-maintenance-only)
+LmcCors is now Security-only.
+See this [blog post](/blog/MVC-security-only)
 :::
 
 ![Latest Stable Version](https://poser.pugx.org/lm-commons/lmc-cors/v)

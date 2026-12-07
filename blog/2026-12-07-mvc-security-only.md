@@ -1,5 +1,5 @@
 ---
-slug: MVC-maintenance-only
+slug: MVC-security-only
 title: LMC MVC-based Modules are now security-only
 authors: [ericr]
 tags: [lm-commons, MVC, upgrade]

@@ -16,8 +16,8 @@ The navigation is also flexible, to allow you having a structure built of pages
 in the admin interface with menus, breadcrumbs and other links.
 
 :::warning
-LmcAdmin is now in Maintenance-only.
-See this [blog post](/blog/MVC-maintenance-only)
+LmcAdmin is now Security-only.
+See this [blog post](/blog/MVC-security-only)
 :::
 
 ![Latest Stable Version](https://poser.pugx.org/lm-commons/lmc-admin/v/stable)

@@ -25,8 +25,8 @@ to your Laminas MVC application. It is designed to be very simple and easy to
 extend.
 
 :::warning
-LmcUser is now in Maintenance-only.
-See this [blog post](/blog/MVC-maintenance-only)
+LmcUser is now Security-only.
+See this [blog post](/blog/MVC-security-only)
 :::
 
 ![Latest Stable Version](http://poser.pugx.org/lm-commons/lmc-user/v)
